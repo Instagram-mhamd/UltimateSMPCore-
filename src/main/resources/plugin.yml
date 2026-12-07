@@ -1,0 +1,118 @@
+name: UltimateSMPCore
+version: '${project.version}'
+main: com.ultimatesmp.UltimateSMPCorePlugin
+api-version: '1.20'
+author: UltimateSMPCore
+description: All-in-one lightweight SMP Core with Async SQLite Economy, Shop, SellGUI, AH, Virtual Stacked Spawners, Bounty, RTP/TPA/Spawn, Tablist, Scoreboard, and ClearLag.
+softdepend:
+  - Vault
+  - PlaceholderAPI
+
+commands:
+  bal:
+    description: View your balance or another player's balance.
+    aliases: [balance, money]
+    usage: /bal [player]
+    permission: smpcore.economy.bal
+  pay:
+    description: Send money to another player.
+    usage: /pay <player> <amount>
+    permission: smpcore.economy.pay
+  baltop:
+    description: View the richest players on the server.
+    aliases: [moneytop, rich]
+    usage: /baltop [chat]
+    permission: smpcore.economy.baltop
+  eco:
+    description: Manage player balances (Admin).
+    usage: /eco <give|take|set> <player> <amount>
+    permission: smpcore.admin
+  shop:
+    description: Open the server shop GUI.
+    usage: /shop [category]
+    permission: smpcore.shop
+  sell:
+    description: Sell items via GUI, hand, or entire inventory.
+    usage: /sell [gui|hand|all]
+    permission: smpcore.sell
+  sellgui:
+    description: Open the quick sell GUI.
+    usage: /sellgui
+    permission: smpcore.sell
+  ah:
+    description: Open the Auction House or list an item.
+    aliases: [auction, auctionhouse]
+    usage: /ah [sell <price>|my|claims]
+    permission: smpcore.ah
+  bounty:
+    description: Open the Bounty GUI or place a bounty on a player.
+    aliases: [bounties]
+    usage: /bounty [set <player> <amount>]
+    permission: smpcore.bounty
+  rtp:
+    description: Safely teleport to a random location.
+    aliases: [wild]
+    usage: /rtp
+    permission: smpcore.rtp
+  tpa:
+    description: Send a teleport request to another player.
+    usage: /tpa <player>
+    permission: smpcore.tpa
+  tpaccept:
+    description: Accept an incoming teleport request.
+    aliases: [tpyes]
+    usage: /tpaccept
+    permission: smpcore.tpa
+  tpdeny:
+    description: Deny an incoming teleport request.
+    aliases: [tpno]
+    usage: /tpdeny
+    permission: smpcore.tpa
+  setspawn:
+    description: Set the server spawn point.
+    usage: /setspawn
+    permission: smpcore.admin
+  spawn:
+    description: Teleport to the server spawn.
+    usage: /spawn
+    permission: smpcore.spawn
+  smpcore:
+    description: Core administration and ClearLag controls.
+    aliases: [ultimatesmp]
+    usage: /smpcore <reload|clearlag|spawner give <player> <type> <amount>>
+    permission: smpcore.admin
+
+permissions:
+  smpcore.economy.bal:
+    default: true
+  smpcore.economy.pay:
+    default: true
+  smpcore.economy.baltop:
+    default: true
+  smpcore.shop:
+    default: true
+  smpcore.sell:
+    default: true
+  smpcore.ah:
+    default: true
+  smpcore.bounty:
+    default: true
+  smpcore.rtp:
+    default: true
+  smpcore.tpa:
+    default: true
+  smpcore.spawn:
+    default: true
+  smpcore.admin:
+    default: op
+    children:
+      smpcore.economy.bal: true
+      smpcore.economy.pay: true
+      smpcore.economy.baltop: true
+      smpcore.shop: true
+      smpcore.sell: true
+      smpcore.ah: true
+      smpcore.bounty: true
+      smpcore.rtp: true
+      smpcore.tpa: true
+      smpcore.spawn: true

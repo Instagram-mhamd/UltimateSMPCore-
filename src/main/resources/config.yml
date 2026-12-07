@@ -1,0 +1,184 @@
+# ==============================================
+# UltimateSMPCore Configuration
+# ==============================================
+
+server-name: "UltimateSMP"
+
+storage:
+  auto-save-interval-seconds: 120
+
+economy:
+  currency-name-singular: "Coin"
+  currency-name-plural: "Coins"
+  currency-symbol: "$"
+  starting-balance: 1000.0
+  max-balance: 1000000000000.0
+  min-pay-amount: 1.0
+
+auction:
+  listing-duration-hours: 24
+  max-listings-per-player: 10
+  listing-fee-percent: 2.0
+  min-price: 10.0
+  max-price: 1000000000.0
+
+spawners:
+  max-stack-size: 500
+  merge-radius: 2
+  generation-interval-seconds: 8
+  max-virtual-storage: 10000
+  hologram-format: "&#F59E0B&l{count}x &f{type} Spawner"
+
+bounty:
+  min-amount: 100.0
+  max-amount: 500000000.0
+
+teleport:
+  rtp-world: "world"
+  rtp-min-radius: 250
+  rtp-max-radius: 5000
+  rtp-cooldown-seconds: 60
+  tpa-timeout-seconds: 45
+  warmup-seconds: 3
+
+tablist:
+  enabled: true
+  update-interval-ticks: 40
+  header:
+    - ""
+    - "&#10B981&lUltimateSMP &8| &fأهلاً بك يا &e{player}"
+    - "&7الرتبة: &f{rank} &8• &7البينغ: &a{ping}ms &8• &7الرصيد: &a{balance}"
+    - ""
+  footer:
+    - ""
+    - "&7المتصلين الآن: &e{online}&8/&7{max} &8• &7TPS: &a{tps}"
+    - "&7استخدم &e/shop &7و &e/ah &7و &e/bounty"
+    - ""
+
+scoreboard:
+  enabled: true
+  update-interval-ticks: 20
+  title: "&#10B981&lUltimateSMP"
+  lines:
+    - "&7&m----------------"
+    - "&fاللاعب: &e{player}"
+    - "&fالرتبة: &b{rank}"
+    - "&fالرصيد: &a{balance}"
+    - "&fالمكافأة: &c{bounty}"
+    - "&fالبينغ: &a{ping}ms"
+    - "&fالقتل/الموت: &e{kills}&8/&7{deaths}"
+    - "&7&m---------------- "
+    - "&eplay.ultimatesmp.net"
+
+clearlag:
+  enabled: true
+  interval-seconds: 600
+  warning-seconds: 30
+  protect-named-items: true
+
+# Prices used by /sell, /sellgui, /sell hand, /sell all AND Virtual Spawner "Sell All"
+sell-prices:
+  IRON_INGOT: 30.0
+  POPPY: 5.0
+  ROTTEN_FLESH: 6.0
+  BONE: 9.0
+  ARROW: 4.0
+  GUNPOWDER: 16.0
+  STRING: 8.0
+  SPIDER_EYE: 10.0
+  BLAZE_ROD: 45.0
+  ENDER_PEARL: 35.0
+  SLIME_BALL: 18.0
+  LEATHER: 12.0
+  BEEF: 10.0
+  PORKCHOP: 10.0
+  MUTTON: 10.0
+  WHITE_WOOL: 7.0
+  COAL: 12.0
+  GOLD_INGOT: 55.0
+  DIAMOND: 250.0
+  EMERALD: 320.0
+  NETHERITE_INGOT: 2600.0
+  WHEAT: 6.0
+  CARROT: 5.0
+  POTATO: 5.0
+  SUGAR_CANE: 4.5
+  MELON_SLICE: 3.0
+  PUMPKIN: 10.0
+  CACTUS: 6.5
+  NETHER_WART: 14.0
+  COBBLESTONE: 1.5
+  STONE: 2.0
+  OAK_LOG: 8.0
+
+messages:
+  prefix: "&#10B981&lSMP &8» &r"
+  no-permission: "&cليس لديك صلاحية لاستخدام هذا الأمر."
+  player-only: "&cهذا الأمر مخصص للاعبين فقط."
+  player-not-found: "&cلم يتم العثور على اللاعب &e{player}&c."
+  invalid-amount: "&cالمبلغ غير صالح! يمكنك استخدام الاختصارات مثل: &e5k, 1.5m, 2b"
+  insufficient-funds: "&cرصيدك غير كافٍ! تحتاج إلى &e{symbol}{required}&c."
+  reload-success: "&aتم إعادة تحميل ملفات UltimateSMPCore بنجاح."
+
+  # Economy
+  balance-self: "&7رصيدك الحالي: &a{symbol}{balance} &8(&7{exact}&8)"
+  balance-other: "&7رصيد اللاعب &e{player}&7: &a{symbol}{balance} &8(&7{exact}&8)"
+  pay-self: "&cلا يمكنك التحويل لنفسك."
+  pay-sent: "&aتم إرسال &e{symbol}{amount} &aإلى &e{player}&a."
+  pay-received: "&aاستلمت مبلغ &e{symbol}{amount} &aمن &e{player}&a."
+  eco-give: "&aتمت إضافة &e{symbol}{amount} &aإلى &e{player}&a. الرصيد: &f{symbol}{balance}"
+  eco-take: "&eتم خصم &c{symbol}{amount} &eمن &f{player}&e. الرصيد: &f{symbol}{balance}"
+  eco-set: "&bتم تعيين رصيد &e{player} &bإلى &f{symbol}{balance}"
+
+  # Shop & Sell
+  shop-bought: "&aتم شراء &e{amount}x {item} &aبمبلغ &e{symbol}{price}&a."
+  shop-sold: "&aتم بيع &e{amount}x {item} &aمقابل &e{symbol}{price}&a."
+  shop-inventory-full: "&cمساحة الحقيبة غير كافية!"
+  shop-no-items: "&cلا تملك أي كمية من هذا الغرض."
+  sell-nothing: "&cلم يتم العثور على أي أغراض قابلة للبيع."
+  sell-success: "&aتم بيع &e{count} &aغرض بمبلغ إجمالي &e{symbol}{total}&a!"
+  sell-returned: "&eتمت إعادة &f{count} &eغرض غير قابل للبيع إلى حقيبتك."
+
+  # Auction House
+  ah-listed: "&aتم عرض &e{item} &aفي المزاد بسعر &e{symbol}{price}&a!"
+  ah-hold-item: "&cأمسك غرضاً في يدك الرئيسية لعرضه في المزاد."
+  ah-max-listings: "&cوصلت للحد الأقصى من العروض (&e{max}&c)."
+  ah-price-bounds: "&cالسعر يجب أن يكون بين &e{symbol}{min} &cو &e{symbol}{max}&c."
+  ah-bought: "&aتم شراء &e{item} &aمن &e{seller} &aبمبلغ &e{symbol}{price}&a!"
+  ah-sold-notify: "&aاشترى &e{buyer} &aغرضك &e{item} &aمقابل &e{symbol}{price}&a!"
+  ah-cancelled: "&eتم إلغاء العرض وإعادة الغرض لحقيبتك."
+  ah-claimed-money: "&aتم جمع أرباح المزاد بقيمة &e{symbol}{amount}&a!"
+  ah-claimed-item: "&aتم استرجاع الغرض المنتهي."
+  ah-already-sold: "&cهذا الغرض تم شراؤه أو إزالته بالفعل."
+
+  # Virtual Stacked Spawners
+  spawner-merged: "&aتم دمج السبونر! العدد الحالي: &e{count}x {type}&a."
+  spawner-max-stack: "&cوصل هذا السبونر للحد الأقصى للدمج (&e{max}x&c)."
+  spawner-sold-all: "&aتم بيع جميع غنائم السبونر (&e{count}&a غرض) بمبلغ &e{symbol}{total}&a!"
+  spawner-empty: "&eمخزن السبونر فارغ حالياً."
+  spawner-withdrawn: "&aتم سحب الغنائم المتاحة إلى حقيبتك."
+
+  # Bounty
+  bounty-self: "&cلا يمكنك وضع مكافأة على نفسك."
+  bounty-set: "&6&l[مطلوب] &eوضع &f{setter} &eمكافأة بقيمة &a{symbol}{amount} &eعلى رأس &c{target}&e!"
+  bounty-claimed: "&6&l[صيد مطلوب] &aقتل &e{killer} &aالمطلوب &c{victim} &aوحصل على &e{symbol}{amount}&a!"
+
+  # Teleportation
+  rtp-searching: "&eجاري البحث عن موقع آمن للنقل العشوائي..."
+  rtp-success: "&aتم نقلك إلى موقع عشوائي آمن! (&f{x}, {y}, {z}&a)"
+  rtp-failed: "&cتعذر العثور على بقعة آمنة، حاول مرة أخرى."
+  rtp-cooldown: "&cانتظر &e{seconds} ثانية &cقبل استخدام النقل العشوائي مجدداً."
+  tpa-self: "&cلا يمكنك إرسال طلب انتقال لنفسك."
+  tpa-sent: "&aتم إرسال طلب انتقال إلى &e{player}&a."
+  tpa-received: "&e{player} &aيريد الانتقال إليك! اكتب &f/tpaccept &aأو &f/tpdeny"
+  tpa-none: "&cلا يوجد طلب انتقال نشط."
+  tpa-denied: "&cتم رفض طلب الانتقال."
+  tp-warmup: "&eسيتم نقلك خلال &f{seconds} ثوانٍ&e... لا تتحرك!"
+  tp-moved: "&cتم إلغاء الانتقال لأنك تحركت!"
+  tp-success: "&aتم الانتقال بنجاح!"
+  spawn-set: "&aتم تحديد نقطة البداية (Spawn) بنجاح في موقعك الحالي."
+  spawn-not-set: "&cلم يتم تحديد نقطة Spawn بعد."
+
+  # ClearLag
+  clearlag-warning: "&e&lتنبيه: &fسيتم تنظيف الأغراض المرمية على الأرض خلال &c{seconds} ثانية&f!"
+  clearlag-done: "&a&lClearLag: &fتم تنظيف &e{count} &fغرض مرمي للحفاظ على ثبات السيرفر."

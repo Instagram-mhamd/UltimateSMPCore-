@@ -1,0 +1,228 @@
+# ==============================================
+# UltimateSMPCore Shop Configuration
+# ==============================================
+
+main-menu:
+  title: "&8&lالمتجر الرئيسي | UltimateSMP"
+  size: 45
+
+categories:
+  farming:
+    slot: 11
+    icon: WHEAT
+    name: "&a&lالزراعة | Farming"
+    title: "&8متجر الزراعة"
+    lore:
+      - "&7البذور والمحاصيل الزراعية"
+      - "&eاضغط لفتح القسم"
+    items:
+      - material: WHEAT
+        slot: 10
+        name: "&eقمح (Wheat)"
+        buy-price: 18.0
+        sell-price: 6.0
+      - material: CARROT
+        slot: 11
+        name: "&6جزر (Carrot)"
+        buy-price: 15.0
+        sell-price: 5.0
+      - material: POTATO
+        slot: 12
+        name: "&eبطاطس (Potato)"
+        buy-price: 15.0
+        sell-price: 5.0
+      - material: SUGAR_CANE
+        slot: 13
+        name: "&aقصب السكر (Sugar Cane)"
+        buy-price: 14.0
+        sell-price: 4.5
+      - material: MELON_SLICE
+        slot: 14
+        name: "&cبطيخ (Melon Slice)"
+        buy-price: 10.0
+        sell-price: 3.0
+      - material: PUMPKIN
+        slot: 15
+        name: "&6يقطين (Pumpkin)"
+        buy-price: 28.0
+        sell-price: 10.0
+      - material: CACTUS
+        slot: 16
+        name: "&2صبار (Cactus)"
+        buy-price: 20.0
+        sell-price: 6.5
+      - material: NETHER_WART
+        slot: 19
+        name: "&4نذر وارت (Nether Wart)"
+        buy-price: 40.0
+        sell-price: 14.0
+
+  spawners:
+    slot: 12
+    icon: SPAWNER
+    name: "&5&lالسبونرات الذكية | Spawners"
+    title: "&8متجر السبونرات الذكية"
+    lore:
+      - "&7تندمج تلقائياً وتجمع الغنائم افتراضياً"
+      - "&eاضغط لفتح القسم"
+    items:
+      - material: SPAWNER
+        spawner-type: ZOMBIE
+        slot: 11
+        name: "&2سبونر زومبي (Zombie Spawner)"
+        buy-price: 75000.0
+        sell-price: -1.0
+      - material: SPAWNER
+        spawner-type: SKELETON
+        slot: 12
+        name: "&fسبونر سكيليتون (Skeleton Spawner)"
+        buy-price: 100000.0
+        sell-price: -1.0
+      - material: SPAWNER
+        spawner-type: CREEPER
+        slot: 13
+        name: "&aسبونر كريبر (Creeper Spawner)"
+        buy-price: 250000.0
+        sell-price: -1.0
+      - material: SPAWNER
+        spawner-type: BLAZE
+        slot: 14
+        name: "&6سبونر بليز (Blaze Spawner)"
+        buy-price: 400000.0
+        sell-price: -1.0
+      - material: SPAWNER
+        spawner-type: IRON_GOLEM
+        slot: 15
+        name: "&fسبونر أيرون جولم (Iron Golem)"
+        buy-price: 1000000.0
+        sell-price: -1.0
+
+  pvp:
+    slot: 13
+    icon: DIAMOND_SWORD
+    name: "&c&lالقتال | PvP"
+    title: "&8متجر القتال والدروع"
+    lore:
+      - "&7أسلحة، دروع، وتفاح ذهبي"
+      - "&eاضغط لفتح القسم"
+    items:
+      - material: DIAMOND_SWORD
+        slot: 10
+        name: "&bسيف ألماس"
+        buy-price: 1800.0
+        sell-price: 450.0
+      - material: DIAMOND_HELMET
+        slot: 11
+        name: "&bخوذة ألماس"
+        buy-price: 2500.0
+        sell-price: 600.0
+      - material: DIAMOND_CHESTPLATE
+        slot: 12
+        name: "&bدرع صدر ألماس"
+        buy-price: 4000.0
+        sell-price: 1000.0
+      - material: GOLDEN_APPLE
+        slot: 13
+        name: "&6تفاحة ذهبية"
+        buy-price: 650.0
+        sell-price: 200.0
+      - material: TOTEM_OF_UNDYING
+        slot: 14
+        name: "&eتوتم الخلود"
+        buy-price: 15000.0
+        sell-price: 3500.0
+      - material: ENDER_PEARL
+        slot: 15
+        name: "&3لؤلؤة الإندر"
+        buy-price: 120.0
+        sell-price: 35.0
+      - material: BOW
+        slot: 16
+        name: "&6قوس (Bow)"
+        buy-price: 300.0
+        sell-price: 60.0
+
+  blocks:
+    slot: 14
+    icon: GRASS_BLOCK
+    name: "&b&lالبلوكات | Blocks"
+    title: "&8متجر البلوكات"
+    lore:
+      - "&7بلوكات البناء والقواعد"
+      - "&eاضغط لفتح القسم"
+    items:
+      - material: STONE
+        slot: 10
+        name: "&fحجر مصقول (Stone)"
+        buy-price: 8.0
+        sell-price: 2.0
+      - material: COBBLESTONE
+        slot: 11
+        name: "&7حصى (Cobblestone)"
+        buy-price: 5.0
+        sell-price: 1.5
+      - material: OAK_LOG
+        slot: 12
+        name: "&6خشب بلوط (Oak Log)"
+        buy-price: 20.0
+        sell-price: 8.0
+      - material: GLASS
+        slot: 13
+        name: "&bزجاج (Glass)"
+        buy-price: 12.0
+        sell-price: 3.0
+      - material: QUARTZ_BLOCK
+        slot: 14
+        name: "&fبلوك كوارتز"
+        buy-price: 45.0
+        sell-price: 15.0
+      - material: OBSIDIAN
+        slot: 15
+        name: "&5أوبسيديان (Obsidian)"
+        buy-price: 180.0
+        sell-price: 60.0
+
+  mobdrops:
+    slot: 15
+    icon: BLAZE_ROD
+    name: "&6&lغنائم الوحوش | MobDrops"
+    title: "&8متجر غنائم الوحوش"
+    lore:
+      - "&7بيع وشراء غنائم الوحوش"
+      - "&eاضغط لفتح القسم"
+    items:
+      - material: ROTTEN_FLESH
+        slot: 10
+        name: "&2لحم فاسد (Rotten Flesh)"
+        buy-price: 18.0
+        sell-price: 6.0
+      - material: BONE
+        slot: 11
+        name: "&fعظم (Bone)"
+        buy-price: 25.0
+        sell-price: 9.0
+      - material: GUNPOWDER
+        slot: 12
+        name: "&7بارود (Gunpowder)"
+        buy-price: 45.0
+        sell-price: 16.0
+      - material: STRING
+        slot: 13
+        name: "&fخيط (String)"
+        buy-price: 24.0
+        sell-price: 8.0
+      - material: BLAZE_ROD
+        slot: 14
+        name: "&6عصا البليز (Blaze Rod)"
+        buy-price: 140.0
+        sell-price: 45.0
+      - material: IRON_INGOT
+        slot: 15
+        name: "&fسبيكة حديد (Iron Ingot)"
+        buy-price: 85.0
+        sell-price: 30.0
+      - material: SLIME_BALL
+        slot: 16
+        name: "&aكرة سلايم (Slime Ball)"
+        buy-price: 50.0
+        sell-price: 18.0
